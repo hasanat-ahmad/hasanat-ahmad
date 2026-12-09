@@ -49,12 +49,12 @@ class Hasanat extends Developer {
       <img src="https://img.shields.io/badge/FaceNet%20(TFLite)-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="FaceNet TFLite"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 LMS Mobile App</h3>
-      <sub><b>INTERNSHIP · FLUTTER</b></sub>
-      <p>Building the mobile app for an existing Learning Management System, running on the same backend as its web platform.</p>
+      <h3>⚡ <a href="https://github.com/hasanat-ahmad/Bill-Samjho">Bill Samjho</a></h3>
+      <sub><b>FLUTTER · ANDROID</b></sub>
+      <p>Read Pakistani electricity bills from a photo or reference number, then get a simple English or Urdu explanation, with 200-unit limit warnings, estimates, and voice readout.</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
-      <img src="https://img.shields.io/badge/REST%20APIs-2E9EF7?style=flat-square" alt="REST APIs"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square" alt="Gemini"/>
     </td>
   </tr>
 </table>
