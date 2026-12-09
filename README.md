@@ -35,8 +35,8 @@ Final-year Computer Science student at COMSATS University Islamabad, focused on 
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hasanat-ahmad&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasanat-ahmad&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8" alt="Most-used programming languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hasanat-ahmad&amp;theme=github_dark" alt="Repository language breakdown" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hasanat-ahmad&amp;theme=github_dark" alt="Commit activity by language" />
   <br />
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hasanat-ahmad&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph" />
 </div>
