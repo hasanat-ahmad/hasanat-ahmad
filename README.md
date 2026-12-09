@@ -19,7 +19,6 @@ Final-year Computer Science student at COMSATS University Islamabad, focused on 
       <p><code>Flutter</code> <code>Android</code> <code>Firebase</code> <code>Gemini</code></p>
       <p>Reads Pakistani electricity bills from a photo or reference number and explains them in simple English or Urdu.</p>
       <ul>
-        <li>Warns before crossing the 200-unit protected limit and estimates the next bill.</li>
         <li>Includes offline voice readout.</li>
         <li>AI reads bill images; on-device rules handle assessments and calculations.</li>
       </ul>
