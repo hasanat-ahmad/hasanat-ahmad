@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F33,55:126E9B,100:7663A6&height=170&section=header&text=HASANAT%20AHMAD&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20FLUTTER%20AND%20FULL-STACK&descSize=16&descAlignY=68" width="100%" alt="Hasanat Ahmad | Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F33,55:126E9B,100:7663A6&height=170&section=header&text=HASANAT%20AHMAD&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=FULL-STACK%20FLUTTER%20DEVELOPER&descSize=16&descAlignY=68" width="100%" alt="Hasanat Ahmad | Full-Stack Flutter Developer" />
   <br />
   <a href="https://www.linkedin.com/in/sahibzada-hasanat-ahmad-52822b29a/">LinkedIn</a> · <a href="mailto:sahibzadahasanatahmad@gmail.com">Email</a> · <a href="https://github.com/hasanat-ahmad">GitHub</a>
 </div>
