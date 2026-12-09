@@ -1,35 +1,36 @@
-# Hasanat Ahmad
-
-**Software Engineer | Flutter & Full-Stack Development**
-
-Final-year Computer Science student at COMSATS University Islamabad, focused on building practical mobile applications, backend services, and AI-powered product features.
-
-[LinkedIn](https://www.linkedin.com/in/sahibzada-hasanat-ahmad-52822b29a/) · [Email](mailto:sahibzadahasanatahmad@gmail.com) · [GitHub](https://github.com/hasanat-ahmad)
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F33,55:126E9B,100:7663A6&height=170&section=header&text=HASANAT%20AHMAD&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20FLUTTER%20%26%20FULL-STACK&descSize=16&descAlignY=68" width="100%" alt="Hasanat Ahmad | Software Engineer" />
+  <br />
+  <a href="https://www.linkedin.com/in/sahibzada-hasanat-ahmad-52822b29a/">LinkedIn</a> · <a href="mailto:sahibzadahasanatahmad@gmail.com">Email</a> · <a href="https://github.com/hasanat-ahmad">GitHub</a>
+</div>
 
 ## About
 
-I enjoy turning ideas into useful software, from cross-platform mobile interfaces to the services behind them. My current focus is Flutter development, Firebase and Node.js backends, and thoughtful AI integrations.
+Final-year Computer Science student at COMSATS University Islamabad, focused on building practical mobile applications, backend services, and AI-powered product features. My current work centers on Flutter, Firebase and Node.js, with AI used where it adds real value.
 
-- **Mobile:** Flutter and Dart
-- **Backend:** Firebase, Node.js, and REST APIs
-- **AI:** Gemini and LLM-powered application features
-- **Current project:** DBrain, an AI-powered database performance monitoring tool for my final-year project
+**Currently building:** DBrain, an AI-powered database performance monitoring tool for my final-year project.
 
-## Selected Projects
+## Featured Work
 
-### [Bill Samjho](https://github.com/hasanat-ahmad/Bill-Samjho)
-**Flutter · Android · Firebase · Gemini**
-
-An Android app that reads Pakistani electricity bills from a photo or reference number and explains them in simple English or Urdu.
-
-- Highlights potential issues and warns before crossing the 200-unit protected limit.
-- Includes next-bill estimates and offline voice readout.
-- Uses AI to read bill images; on-device rules produce the app's assessments and calculations.
-
-### [MTAG Queue Skipper](https://github.com/hasanat-ahmad/MTAG-Queue-Skipper)
-**Flutter · Firebase · Stripe**
-
-A mobile app for MTAG registration in Islamabad, supporting vehicle registration, in-app payments, queue tokens, and on-device face matching for verification.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hasanat-ahmad/Bill-Samjho">Bill Samjho</a></h3>
+      <p><code>Flutter</code> <code>Android</code> <code>Firebase</code> <code>Gemini</code></p>
+      <p>Reads Pakistani electricity bills from a photo or reference number and explains them in simple English or Urdu.</p>
+      <ul>
+        <li>Warns before crossing the 200-unit protected limit and estimates the next bill.</li>
+        <li>Includes offline voice readout.</li>
+        <li>AI reads bill images; on-device rules handle assessments and calculations.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hasanat-ahmad/MTAG-Queue-Skipper">MTAG Queue Skipper</a></h3>
+      <p><code>Flutter</code> <code>Firebase</code> <code>Stripe</code></p>
+      <p>A mobile app for MTAG registration in Islamabad, supporting vehicle registration, in-app payments, queue tokens, and on-device face matching for verification.</p>
+    </td>
+  </tr>
+</table>
 
 ## Experience & Leadership
 
@@ -38,9 +39,9 @@ A mobile app for MTAG registration in Islamabad, supporting vehicle registration
 
 ## Technical Skills
 
-- **Mobile:** Flutter, Dart
-- **Web:** React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
-- **Backend & data:** Node.js, Express, Firebase, MongoDB, PostgreSQL, REST APIs
-- **AI / ML:** Python, TensorFlow, Gemini
-- **Languages:** Java, C++, C, Go
-- **Tools:** Git, GitHub, VS Code
+- **Mobile:** <code>Flutter</code> <code>Dart</code>
+- **Web:** <code>React</code> <code>TypeScript</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Tailwind CSS</code>
+- **Backend & data:** <code>Node.js</code> <code>Express</code> <code>Firebase</code> <code>MongoDB</code> <code>PostgreSQL</code> <code>REST APIs</code>
+- **AI / ML:** <code>Python</code> <code>TensorFlow</code> <code>Gemini</code>
+- **Languages:** <code>Java</code> <code>C++</code> <code>C</code> <code>Go</code>
+- **Tools:** <code>Git</code> <code>GitHub</code> <code>VS Code</code>
